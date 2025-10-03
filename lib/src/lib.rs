@@ -26,4 +26,7 @@ pub enum Device {
     Wingtech,
     Pinephone,
     Uz801,
+
+    #[serde(alias = "sim7600g-h")]
+    Sim7600gh,
 }

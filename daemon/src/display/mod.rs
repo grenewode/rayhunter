@@ -5,6 +5,7 @@ mod generic_framebuffer;
 
 pub mod headless;
 pub mod orbic;
+pub mod sim7600hg;
 pub mod tmobile;
 pub mod tplink;
 pub mod tplink_framebuffer;
